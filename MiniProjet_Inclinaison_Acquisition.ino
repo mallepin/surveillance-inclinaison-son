@@ -112,7 +112,7 @@ float calcul_angle() {
     if (IMU.accelerationAvailable()) {
       IMU.readAcceleration(ax, ay, az);
       // formule pour le calcul de l'angle 
-      float angle_brut = atan2(ax, sqrt(ay * ay + az * az)) * 180.0f / PI;
+      angle_brut = atan2(ax, sqrt(ay * ay + az * az)) * 180.0f / PI;
 
 
       // Calcul uniquement si la référence existe ()
